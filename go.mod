@@ -1,10 +1,10 @@
 module github.com/ksysoev/spam47
 
-go 1.21.4
+go 1.25.0
 
 require (
 	github.com/bbalet/stopwords v1.0.0
 	github.com/jbrukh/bayesian v0.0.0-20231117143245-13ae6f916c7a
 )
 
-require golang.org/x/text v0.14.0 // indirect
+require golang.org/x/text v0.39.0 // indirect
